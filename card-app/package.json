@@ -1,0 +1,38 @@
+{
+  "name": "interest-card-app",
+  "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "scripts": {
+    "build:landing": "taro build --type h5",
+    "build:tt": "taro build --type tt",
+    "build:preview": "pnpm build:landing && pnpm --dir opencard build:h5 && pnpm --dir server build",
+    "start": "pnpm --dir server start",
+    "dev": "pnpm build:preview && pnpm start",
+    "verify": "pnpm build:preview && pnpm build:tt && pnpm --dir opencard lint && pnpm --dir opencard build:tt && node scripts/verify.mjs",
+    "build:demo": "vite build preview --outDir ../dist-demo --emptyOutDir && pnpm --dir server build",
+    "dev:demo": "pnpm build:demo && pnpm start"
+  },
+  "dependencies": {
+    "@tarojs/components": "4.2.0",
+    "@tarojs/plugin-framework-react": "4.2.0",
+    "@tarojs/plugin-platform-h5": "4.2.0",
+    "@tarojs/plugin-platform-tt": "4.2.0",
+    "@tarojs/runtime": "4.2.0",
+    "@tarojs/shared": "4.2.0",
+    "@tarojs/taro": "4.2.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.160.1"
+  },
+  "devDependencies": {
+    "@babel/core": "7.27.4",
+    "@tarojs/cli": "4.2.0",
+    "@tarojs/vite-runner": "4.2.0",
+    "@types/node": "20.19.0",
+    "@types/react": "18.3.20",
+    "ajv": "8.17.1",
+    "babel-preset-taro": "4.2.0",
+    "typescript": "5.8.3",
+    "vite": "4.5.14"
+  }
+}

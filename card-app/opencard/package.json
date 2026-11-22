@@ -1,0 +1,20 @@
+{
+  "name": "interest-card-widget",
+  "private": true,
+  "scripts": {
+    "build:h5": "node build.mjs h5",
+    "build:tt": "node build.mjs tt",
+    "lint": "lint-lynx-css --dir src"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@open-dy/vibecoding-sdk-opencard": "0.0.1",
+    "@open-dy/opencard-taro": "0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/react": "18.3.20",
+    "@types/node": "20.19.0"
+  }
+}
