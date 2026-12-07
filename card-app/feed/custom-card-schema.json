@@ -45,18 +45,23 @@
       "minLength": 2,
       "maxLength": 4,
       "pattern": "^[a-zA-Z0-9\\u4e00-\\u9fa5]+$",
-      "description": "结合内容特点生成推荐理由前缀，与 Suffix 拼接后共同表达完整推荐理由，避免重复；Prefix 与 Suffix 拼接后的总长度必须在 2~10 个字之间（即两者长度之和 ≥ 2 且 ≤ 10），仅支持中英文、数字，不可输入特殊符号"
+      "description": "Feed 卡顶部标题前缀，与 Suffix 拼接成完整标题。完整标题须具体可辨识，从用户视角描述实际功能，让用户看懂用途与操作方向；不能仅用地名、行业/品类、抽象概念或缺少功能描述的主题短语，不用内部术语、黑话。正例：生成今日穿搭、记录每日步数；反例：北京、美食、生活、穿搭灵感、星座。长度和格式按本 Schema：前缀 2~4 字，拼接后 4~10 字，仅中英文、数字，无特殊符号"
     },
     "RecommendReasonSuffix": {
       "type": "string",
       "minLength": 2,
       "maxLength": 6,
       "pattern": "^[a-zA-Z0-9\\u4e00-\\u9fa5]+$",
-      "description": "结合内容特点生成推荐理由后缀，强调内容的吸引力和浏览价值；Prefix 与 Suffix 拼接后的总长度必须在 2~10 个字之间（即两者长度之和 ≥ 2 且 ≤ 10），仅支持中英文、数字，不可输入特殊符号"
+      "description": "Feed 卡顶部标题后缀，与 Prefix 拼接成完整标题，命名要求同 Prefix，避免语义重复。后缀 2~6 字，仅中英文、数字，无特殊符号"
     },
     "PrimaryColor": {
       "type": "string",
       "description": "主色调。取脚本输出的 baseColor.hex 写入。仅当用户明确指定主色调时才自行覆盖。颜色格式为十六进制，例如：#051328"
+    },
+    "BgMusicUrl": {
+      "type": "string",
+      "description": "必填背景音乐 URL。默认优先按当前卡片内容生成 BGM：先读 skill 的 references/opencard/bgm-pe.md 编译 PE，再调 mm_tool_music_*（prompt=PE，必须 is_instrumental=true，必须传 name 短中文曲名，lyrics 留空，禁止在提示词写无人声），写入返回的真实 https URL。只有用户明确要求使用曲库/默认音乐/不生成，或生成失败重试后仍不可用时，才从 bgm-catalog.json 按 summary/tags 匹配曲库（曲库全部条目均可）并兜底。完整保留全部 query 参数，禁止伪造占位符、示例 URL 或本地路径。禁止省略本字段或写空字符串。",
+      "pattern": "^https://"
     },
     "ContentInfoList": {
       "type": "array",
@@ -90,6 +95,7 @@
     "TemplateStyleType",
     "DataFetchMode",
     "CardBackgroundUrl",
+    "BgMusicUrl",
     "Button",
     "RecommendReasonPrefix",
     "RecommendReasonSuffix",

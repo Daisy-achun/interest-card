@@ -1,0 +1,21 @@
+{
+  "AppID": "tt09357f88974857ee01",
+  "CardAppID": "tt693f1f82f74237e622",
+  "PlanName": "写在风景里 - 场景手写互动投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7710439782626822927_ext/imagex-q75/10092e341e9e.png",
+  "PrimaryColor": "#253974",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7710439782626822927_ext/eec173a5b1a0.mp3",
+  "Button": "写一份寄语",
+  "RecommendReasonPrefix": "把字写进",
+  "RecommendReasonSuffix": "风景里",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=ODQzRDA5QTlFMEVBNzZqdHgxdDhl&share_channel=copy"
+    }
+  ],
+  "__timestamp": 1796183623628
+}
