@@ -1,0 +1,21 @@
+{
+  "AppID": "tt3d1e4ba3a36c04c701",
+  "CardAppID": "tt0d077bba937534e122",
+  "PlanName": "信息流推荐 - 在叶子上写字",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7703969601052379938_ext/ba2ef9c2f076.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7703969601052379938_ext/a1a7e4139985.mp3",
+  "Button": "去叶上写字",
+  "RecommendReasonPrefix": "在叶子",
+  "RecommendReasonSuffix": "上写字",
+  "PrimaryColor": "#093534",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=OUYxQTE2OTEwQkM5NzZqdHplODc2&share_channel=copy"
+    }
+  ],
+  "__timestamp": 1795684874650
+}

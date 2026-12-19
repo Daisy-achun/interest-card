@@ -1,0 +1,11 @@
+{
+  "appName": "写在风景里",
+  "slogan": "在风景里写下心情",
+  "iconFileId": "red_skill_tool_image/Taq-q7nR2cxoKNBQPU49S10ObNsoGVvBdO60Lpk3q67b6UM.jpg",
+  "coverFileId": "red_skill_tool_image/9AhYCT3_jOhHVd8902hNjGCKyLEn8UQzpzV71yqu39fXktg.jpg",
+  "version": "1.0.0",
+  "pkgFileId": "red_app/ONE13JrpKjOqlaCXWTxSrQp1hd3Cai4UAcywSZ_8uUyKwzg.zip",
+  "md5": "89dc29a9a87fa1c1bbe655ce74fbe268",
+  "categories": ["image_creation"],
+  "authorizations": ["photos"]
+}

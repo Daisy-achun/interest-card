@@ -7,3 +7,25 @@ dist-*/
 .env.*
 !.env.example
 !.env.sample
+
+# Local-only tooling, duplicates and build artifacts (source of truth is card-app/)
+douyin-landscape/
+.cli-tools/
+.video-ref/
+handoff.zip
+写在风景里-抖音复刻交接.zip
+leaf-writing-card/.dycard/
+leaf-writing-card/.agents/
+leaf-writing-card/.claude/
+leaf-writing-card/.cursor/
+leaf-writing-card/.trae/
+leaf-writing-card/server/.vscode/
+xhs-minitool-landscape/.redapp-session/
+xhs-minitool-landscape/.stroke-build/
+xhs-minitool-landscape/preview-qr*.png
+xhs-minitool-landscape/preview.json
+xhs-minitool-landscape/写在风景里-minitool.zip
+
+# The XHS minitool finished build is kept as a deliverable snapshot
+!xhs-minitool-landscape/dist/
+!xhs-minitool-landscape/dist/**
